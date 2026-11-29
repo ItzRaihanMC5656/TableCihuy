@@ -68,10 +68,10 @@ Menyusun header dan isi kolom menjadi tabel, lalu **mengembalikannya sebagai str
 
 ## 🛠️ Cara Menggunakan
 
-**1️⃣ Clone repository** (ganti `USERNAME` dengan username GitHub pemilik repository)
+**1️⃣ Clone repository**
 
 ```bash
-git clone https://github.com/USERNAME/TableCihuy.git
+git clone https://github.com/ItzRaihanMC5656/TableCihuy.git
 cd TableCihuy
 ```
 
